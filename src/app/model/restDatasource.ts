@@ -13,7 +13,8 @@ export class RestDataSource {
   auth_token?: string;
 
   constructor(private http: HttpClient) {
-    this.baseUrl = `${PROTOCOL}://${location.hostname}:${PORT}/`;
+    // this.baseUrl = `${PROTOCOL}://${location.hostname}:${PORT}/`;
+    this.baseUrl = '/api/';
   }
 
   getUsers(): Observable<User[]> {

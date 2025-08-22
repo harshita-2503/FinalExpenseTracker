@@ -1,0 +1,97 @@
+{
+  "configVersion": 1,
+  "timestamp": 1755864313440,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk-JZYMJTCT.js",
+        "/chunk-LAKM25QB.js",
+        "/chunk-LR3C54Q3.js",
+        "/chunk-NKATCMRN.js",
+        "/chunk-PBBBUHJG.js",
+        "/chunk-U7UK6LYI.js",
+        "/chunk-XGMAO6RP.js",
+        "/chunk-XPQRPUMC.js",
+        "/favicon.ico",
+        "/index.html",
+        "/main-PFW45KC6.js",
+        "/manifest.webmanifest",
+        "/polyfills-FFHMD2TL.js",
+        "/styles-5INURTSO.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/icons/icon-128x128.png",
+        "/icons/icon-144x144.png",
+        "/icons/icon-152x152.png",
+        "/icons/icon-192x192.png",
+        "/icons/icon-384x384.png",
+        "/icons/icon-512x512.png",
+        "/icons/icon-72x72.png",
+        "/icons/icon-96x96.png"
+      ],
+      "patterns": [
+        "https:\\/\\/fonts\\.googleapis\\.com\\/css2\\?family=Libertinus\\+Sans:ital,wght@0,400;0,700;1,400&family=Oswald:wght@200\\.\\.700&display=swap"
+      ]
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/chunk-JZYMJTCT.js": "9faebcc2d28810e52b3f3e189db1042309f36e3f",
+    "/chunk-LAKM25QB.js": "b72ae28c14b995d3050097580581b5535a51afa1",
+    "/chunk-LR3C54Q3.js": "c847ea3fe4b85cbb5b836006534817328d218938",
+    "/chunk-NKATCMRN.js": "84c37a317923f913b0fd27d43b60925aeaed2cf0",
+    "/chunk-PBBBUHJG.js": "7469ce665b0d8874023bccbb72c222f102d5ea17",
+    "/chunk-U7UK6LYI.js": "1c17f1b48aadabc5a8c0f5516e5016984cc31267",
+    "/chunk-XGMAO6RP.js": "7341fd34bbd9318bb0aadc398736b6037421f8a9",
+    "/chunk-XPQRPUMC.js": "dd3cc86cda8bbbbf2699c786f82401e946a0c1a6",
+    "/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/index.html": "8ee72104dc9006427bc670c70ffec917f50c813f",
+    "/main-PFW45KC6.js": "4d0a5f55415f79373f60a4fecbd1fa129ab8219e",
+    "/manifest.webmanifest": "b3d162fdd5a4fe589a57bcd7a2433c8f8b7224c1",
+    "/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
+    "/styles-5INURTSO.css": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

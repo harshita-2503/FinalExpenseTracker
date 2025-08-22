@@ -50,6 +50,8 @@ export class LoginComponent {
       })
       .catch((err) => console.error('Login error:', err));
   }
+
+  
   setUser(userId: string) {
     this.userDetails.setUser(userId, this.auth.getDisplayName());
     console.log(
@@ -90,7 +92,7 @@ export class LoginComponent {
               this.router.navigateByUrl('/');
             }
           }
-          // this.errorMessage = 'Authentication Failed';
+         // this.errorMessage = 'Authentication Failed';
         });
     } else {
       console.log('Not working');
