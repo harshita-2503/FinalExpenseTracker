@@ -18,6 +18,7 @@ export class LoginComponent {
   authenticationData: any;
   loginAs: string = 'user';
   submittedForm: boolean = false;
+  errorMessage: string = '';
 
   constructor(
     private auth: AuthService,
@@ -51,7 +52,6 @@ export class LoginComponent {
       .catch((err) => console.error('Login error:', err));
   }
 
-  
   setUser(userId: string) {
     this.userDetails.setUser(userId, this.auth.getDisplayName());
     console.log(
@@ -80,19 +80,28 @@ export class LoginComponent {
             console.log(response);
             this.currentUserId = localStorage.getItem('user_id');
             this.currentUserName = this.authenticationData.value.user_name;
-            if (this.currentUserId != null && this.loginAs == 'user') {
-              this.userDetail.setUser(this.currentUserId, this.currentUserName);
-              console.log(this.loginAs);
-              this.router.navigateByUrl('/show-groups');
-            } else if (this.loginAs == 'admin') {
-              console.log('routing to admin panel');
-              this.router.navigateByUrl('/admin/show-all-groups');
-            } else {
-              console.log('user undefined');
-              this.router.navigateByUrl('/');
+            try {
+              if (this.currentUserId != null && this.loginAs == 'user') {
+                this.userDetail.setUser(
+                  this.currentUserId,
+                  this.currentUserName
+                );
+                console.log(this.loginAs);
+                this.router.navigateByUrl('/show-groups');
+              } else if (this.loginAs == 'admin') {
+                console.log('routing to admin panel');
+                this.router.navigateByUrl('/admin/show-all-groups');
+              } else {
+                console.log('user undefined');
+                this.router.navigateByUrl('/');
+              }
+            } catch (error: any) {
+              console.error(error.message); // logs: "currentUser is undefined"
+              this.errorMessage = error.message; // bind to UI for display
+              this.router.navigateByUrl('/'); // fallback route
             }
           }
-         // this.errorMessage = 'Authentication Failed';
+          // this.errorMessage = 'Authentication Failed';
         });
     } else {
       console.log('Not working');
